@@ -14,3 +14,12 @@
 - Software Development
 - Problem Solving
 
+
+
+## Goals
+
+- Learn Git and GitHub collaboration.
+- Improve teamwork skills.
+- Complete the Team Toolkit project.
+- Improve software development skills.
+
