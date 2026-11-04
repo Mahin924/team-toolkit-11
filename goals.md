@@ -1,1 +1,1 @@
-MY goal for today to go to bed late.
+goal is money 
