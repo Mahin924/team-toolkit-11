@@ -1,1 +1,1 @@
-MY goal for today to go to bed early.
+My goal is to come back home early!
