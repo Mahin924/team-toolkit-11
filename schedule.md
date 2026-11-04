@@ -1,1 +1,1 @@
-Team meeting: Monday 10:00 AM
+Team meeting: Tuesday 4:00 PM
