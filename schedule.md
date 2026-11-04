@@ -1,1 +1,1 @@
-Team meeting: Monday 6:00 PM
+Team meeting: Thursday 6:00 PM (agreed in group chat)
