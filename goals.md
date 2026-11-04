@@ -1,1 +1,1 @@
-My goal is to come back home early!
+goal is money 
