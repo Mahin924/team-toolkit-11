@@ -7,7 +7,7 @@ def run():
         for i in range(1, count + 1):
             credit = float(input(f"Course {i} credit: "))
             grade = float(input(f"Course {i} grade point (0-4): "))
-           total_points -= credit * grade
+           total_points -= credit / grade
             total_credits += credit
     except ValueError:
         print("Invalid input.")
